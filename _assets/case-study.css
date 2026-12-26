@@ -1,0 +1,15 @@
+/* Case study section (Keychron Q6 HE 8K at RTINGS). Hand-written; uses the site's own variables and type scale. */
+.case-study{padding:0 0 78px}
+.case-panel{border:1px solid var(--line);border-radius:12px;padding:44px 44px 30px;background:linear-gradient(115deg,var(--surface),var(--bg))}
+.case-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
+.case-study h2{font-size:30px;max-width:520px}
+.case-aside{max-width:370px}
+.case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:28px}
+.case-stat{background:var(--card);padding:24px 26px}
+.case-note{margin-top:0}
+.case-note a{color:var(--accent);white-space:nowrap}
+.case-note a:hover{text-decoration:underline}
+@media(max-width:1100px){.case-panel{padding:34px}}
+@media(max-width:800px){.case-head{align-items:flex-start;flex-direction:column;gap:15px}.case-aside{max-width:520px}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:540px){.case-study{padding-bottom:46px}.case-panel{padding:27px 22px 23px}.case-study h2{font-size:25px}.case-stat{padding:18px 16px}}
+@media print{.case-panel{break-inside:avoid}}
