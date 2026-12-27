@@ -19,12 +19,6 @@
 .case-grid.case-grid-3{grid-template-columns:repeat(3,minmax(0,1fr))}
 @media(max-width:760px){.case-grid.case-grid-3{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:540px){.pro-play{margin-top:-24px}}
-.pro-body{display:grid;grid-template-columns:minmax(0,1fr) 380px;gap:24px;margin-bottom:28px}
-.pro-body .case-grid.case-grid-3{grid-template-columns:minmax(0,1fr);margin-bottom:0}
-.pro-photo{display:flex;flex-direction:column;margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
-.pro-photo img{flex:1 1 0;height:0;min-height:300px;width:100%;object-fit:cover;object-position:50% 100%;display:block}
-.pro-photo figcaption{padding:10px 14px;font:9px var(--mono);letter-spacing:.3px;line-height:1.6;color:var(--muted);border-top:1px solid var(--line)}
-@media(max-width:800px){.pro-body{grid-template-columns:minmax(0,1fr)}.pro-photo{order:-1}.pro-photo img{flex:none;height:auto;min-height:0;aspect-ratio:1/1}}
 /* QMK acknowledgment, inside the project section. */
 .project-thanks{margin-top:34px;padding:26px 28px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
 .project-thanks-text{color:var(--muted);font-size:12px;line-height:1.8;max-width:820px}
