@@ -1,0 +1,36 @@
+/* Reading sizes for the built site. The original build set most text at 9-13px; these overrides
+   bring it in line with zgm.gg (body text 14.5-18px, small print 12-13px). Loaded after the built
+   stylesheet and before case-study.css. Removing this file's <link> restores the original sizes.
+   Headings and the illustrations (SVG key legends, scene labels) are left as built. */
+.nav-links a{font-size:15px}
+.badge{font-size:13px}
+.hero-description{font-size:18px;line-height:1.75;max-width:560px}
+.button{font-size:15px}
+.visual-caption{font-size:11px}
+.identity-name,.spec-tags{font-size:12px}
+.eyebrow{font-size:12.5px}
+.heading-aside{font-size:15px;line-height:1.7;max-width:360px}
+.feature-card h3{font-size:18px}
+.feature-card p{font-size:14.5px;line-height:1.75}
+.capability-tabs button{font-size:14px}
+.capability-copy{font-size:15.5px;line-height:1.75}
+.capability-note{font-size:13px}
+.capability-drawing figcaption{font-size:13px}
+.performance-description{font-size:15px;line-height:1.75;max-width:420px}
+.rate-label{font-size:12px;line-height:1.5}
+.pulse-row{font-size:11px}
+.pulse-note{font-size:12px}
+.performance-note{font-size:13px;line-height:1.7}
+.resource-title{font-size:16px}
+.resource-description{font-size:14px}
+.resource-action{font-size:12px;padding:6px 11px}
+.project-note{font-size:13px;line-height:1.7}
+.updates p:not(.eyebrow){font-size:16px;line-height:1.7;max-width:480px}
+.footer-tagline{font-size:14px;max-width:300px}
+.footer-links{font-size:14px}
+.footer-links h3{font-size:13.5px}
+.footer-bottom{font-size:12.5px}
+.footer-bottom span:last-child{font-size:12px}
+@media(max-width:850px){.capability-drawing figcaption{font-size:12.5px}}
+@media(max-width:800px){.hero-description{max-width:560px}.heading-aside{max-width:520px}.performance-description{max-width:560px}}
+@media(max-width:540px){.badge{font-size:12px}.hero-description{font-size:16px;line-height:1.75}.button{font-size:14px}.visual-caption{font-size:9px;margin-top:-8px}.identity-name{font-size:11px}.spec-tags{font-size:10px}.eyebrow{font-size:12px}.heading-aside{font-size:14.5px}.feature-card p{font-size:14.5px}.capability-tabs button{font-size:13px}.capability-copy{font-size:15px}.capability-note{font-size:12.5px}.rate-label{font-size:11.5px}.pulse-note{font-size:11px}.performance-note{font-size:12.5px}.resource-title{font-size:15px}.resource-description{font-size:13.5px;max-width:230px}.resource-action{font-size:11.5px;padding:5px 9px;max-width:132px}.project-note{font-size:12.5px}.updates p:not(.eyebrow){font-size:15px}.footer-bottom{font-size:12px}}

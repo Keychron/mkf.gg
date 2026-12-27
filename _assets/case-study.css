@@ -3,14 +3,14 @@
 .case-panel{border:1px solid var(--line);border-radius:12px;padding:44px 44px 30px;background:linear-gradient(115deg,var(--surface),var(--bg))}
 .case-head{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:34px}
 .case-study h2{font-size:30px;max-width:520px}
-.case-aside{max-width:370px}
+.case-aside{max-width:430px}.case-head>div:first-child{flex:none}@media(max-width:960px){.case-head{align-items:flex-start;flex-direction:column;gap:15px}.case-aside{max-width:600px}}
 .case-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:10px;overflow:hidden;margin-bottom:28px}
 .case-stat{background:var(--card);padding:24px 26px}
 .case-note{margin-top:0}
 .case-note a{color:var(--accent);white-space:nowrap}
 .case-note a:hover{text-decoration:underline}
 @media(max-width:1100px){.case-panel{padding:34px}}
-@media(max-width:800px){.case-head{align-items:flex-start;flex-direction:column;gap:15px}.case-aside{max-width:520px}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:800px){.case-head{align-items:flex-start;flex-direction:column;gap:15px}.case-aside{max-width:560px}.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:540px){.case-study{padding-bottom:46px}.case-panel{padding:27px 22px 23px}.case-study h2{font-size:25px}.case-stat{padding:18px 16px}}
 @media print{.case-panel{break-inside:avoid}}
 /* Pro play (Legacy): same panel as the case study, sits close under it. */
@@ -23,24 +23,24 @@
 .pro-body .case-grid.case-grid-3{grid-template-columns:minmax(0,1fr);margin-bottom:0}
 .pro-photo{display:flex;flex-direction:column;margin:0;border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
 .pro-photo img{flex:1 1 0;height:0;min-height:300px;width:100%;object-fit:cover;object-position:50% 100%;display:block}
-.pro-photo figcaption{padding:10px 14px;font:9px var(--mono);letter-spacing:.3px;line-height:1.6;color:var(--muted);border-top:1px solid var(--line)}
+.pro-photo figcaption{padding:10px 14px;font:12px var(--mono);letter-spacing:.3px;line-height:1.6;color:var(--muted);border-top:1px solid var(--line)}
 @media(max-width:800px){.pro-body{grid-template-columns:minmax(0,1fr)}.pro-photo{order:-1}.pro-photo img{flex:none;height:auto;min-height:0;aspect-ratio:1/1}}
 /* QMK acknowledgment, inside the project section. */
 .project-thanks{margin-top:34px;padding:26px 28px;border:1px solid var(--line);border-radius:10px;background:var(--card)}
-.project-thanks-text{color:var(--muted);font-size:12px;line-height:1.8;max-width:820px}
+.project-thanks-text{color:var(--muted);font-size:14.5px;line-height:1.75;max-width:900px}
 .project-thanks a{color:var(--accent)}
 .project-thanks a:hover{text-decoration:underline}
-@media(max-width:540px){.project-thanks{padding:21px 20px}.project-thanks-text{font-size:11px}}
+@media(max-width:540px){.project-thanks{padding:21px 20px}.project-thanks-text{font-size:14px}}
 /* Services: development and manufacturing contact. */
 .services{padding:0 0 78px}
 .services-panel{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:40px 44px}
-.services-copy{max-width:640px}
+.services-copy{max-width:680px}
 .services h2{font-size:30px}
-.services-text{color:var(--muted);font-size:13px;line-height:1.8;margin-top:12px}
+.services-text{color:var(--muted);font-size:16px;line-height:1.7;margin-top:12px}
 .services-action{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:none}
-.services-mail{font:11px var(--mono);color:var(--muted)}
+.services-mail{font:13px var(--mono);color:var(--muted)}
 .services-mail:hover{color:var(--accent)}
 @media(max-width:1100px){.services-panel{padding:34px}}
 @media(max-width:800px){.services-panel{flex-direction:column;align-items:flex-start;gap:24px}}
-@media(max-width:540px){.services{padding-bottom:46px}.services-panel{padding:27px 22px}.services h2{font-size:25px}.services-text{font-size:12px}}
+@media(max-width:540px){.services{padding-bottom:46px}.services-panel{padding:27px 22px}.services h2{font-size:25px}.services-text{font-size:15px}}
 @media print{.services-panel,.project-thanks{break-inside:avoid}}
